@@ -18,11 +18,11 @@
 
 Name:		remmina
 Version:	1.4.43
-Release:	3
+Release:	4
 Summary:	GTK+ remote desktop client
 Group:		Networking/Remote access
 License:	GPLv2+
-URL:		https://www.remmina.org/wp/
+URL:		https://remmina.org/
 Source0:	https://gitlab.com/Remmina/Remmina/-/archive/v%{version}/Remmina-v%{version}.tar.bz2
 #Mirror Source0:	https://github.com/FreeRDP/Remmina/archive/refs/tags/v%{version}/%{name}-%{version}.tar.gz
 
