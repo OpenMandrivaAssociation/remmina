@@ -17,8 +17,8 @@
 %bcond_with st_plugin
 
 Name:		remmina
-Version:	1.4.43
-Release:	4
+Version:	1.4.44
+Release:	1
 Summary:	GTK+ remote desktop client
 Group:		Networking/Remote access
 License:	GPLv2+
